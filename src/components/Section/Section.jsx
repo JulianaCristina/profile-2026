@@ -1,9 +1,11 @@
 export const Section = ({ sessionTitle, resumeItems }) => {
   const renderList = list => {
     return (
-      <ul className="list-disc list-inside mt-2 text-gray-600 dark:text-gray-300">
+      <ul className="list-none mt-2 text-gray-600 dark:text-gray-300">
         {list.map((list, index) => (
-          <li key={index}>{list.item}</li>
+          <li className="list-none before:content-['-\00a0'] before:text-lg" key={index}>
+            {list.item}
+          </li>
         ))}
       </ul>
     );
