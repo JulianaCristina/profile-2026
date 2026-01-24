@@ -9,7 +9,7 @@ export const Header = ({ name, jobTitle }) => {
     setIsDarkMode(!isDarkMode);
   };
   return (
-    <div className="flex justify-star items-center max-w-[600px] w-full">
+    <div className="flex justify-star items-center max-w-[800px] w-full">
       <Avatar />
       <div className="flex flex-col ml-4 align-text-left w-full">
         <p className="text-[20px] text-gray-800 dark:text-white">{name}</p>

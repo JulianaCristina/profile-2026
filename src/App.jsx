@@ -8,7 +8,7 @@ import { languages } from './data/languages.js';
 
 function App() {
   return (
-    <div className="mx-auto my-6 w-full max-w-[600px] px-4 sm:my-10 sm:px-8 dark:background-gray-900">
+    <div className="mx-auto my-6 w-full max-w-[800px] px-4 sm:my-10 sm:px-8 dark:background-gray-900">
       <Header name="Juliana Gonçalves" jobTitle="Frontend Engineer" />
       <About />
       <Section sessionTitle={'Work Experience'} resumeItems={workExperience} />
