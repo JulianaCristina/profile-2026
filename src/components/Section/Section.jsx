@@ -17,7 +17,13 @@ export const Section = ({ sessionTitle, resumeItems }) => {
         {resumeItems.map((item, index) => (
           <div key={index}>
             <div className="mb-6">
-              <p className="text-gray-800 dark:text-white font-semibold">{item.title}</p>
+              <a
+                href={item.link}
+                target="_blank"
+                className={`${item.link && 'underline'} text-gray-800 dark:text-white font-semibold`}
+              >
+                {item.title}
+              </a>
               {item.subtitle && (
                 <p className="text-gray-600 dark:text-gray-300 text-sm">{item.subtitle}</p>
               )}

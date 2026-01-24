@@ -1,6 +1,7 @@
 export const workExperience = [
   {
     title: 'Frontend Engineer at Nesa Solutions Inc.',
+    link: 'https://nesasolutions.com/',
     date: 'Mar 2024 - Present',
     location: 'Miami, Florida (Remote)',
     list: [
@@ -23,6 +24,7 @@ export const workExperience = [
   },
   {
     title: 'Frontend Engineer at Cvortex',
+    link: 'https://cvortex.com/',
     date: 'Jun 2021 - Feb 2024',
     location: 'Uberlândia, Brazil (Remote)',
     list: [
@@ -45,6 +47,7 @@ export const workExperience = [
   },
   {
     title: 'Frontend Engineer at Ene Solutions',
+    link: 'https://enesolucoes.com.br/',
     date: 'Jul 2020 - Jun 2021',
     location: 'Uberlândia, Brazil (Remote)',
     list: [
@@ -64,6 +67,7 @@ export const workExperience = [
   },
   {
     title: 'Full Stack Engineer at Ipê Digital',
+    link: 'https://ssotica.com.br/',
     date: 'Jan 2019 - Apr 2020',
     location: 'Uberlândia, Brazil',
     list: [
@@ -86,11 +90,12 @@ export const workExperience = [
   },
   {
     title: 'Full Stack Engineer at DVÖS Group',
+    link: 'https://www.cafedocerrado.org/',
     date: 'Aug 2017 - Aug 2018',
     location: 'Patrocínio, Brazil',
     list: [
       {
-        item: 'Built landing pages and microsites for multiple marketing campaigns.'
+        item: 'Built landing pages and microsites for multiple marketing campaigns, including coffee companies.'
       },
       {
         item: 'Enhanced user experience and SEO performance through responsive layouts and optimized assets.'
